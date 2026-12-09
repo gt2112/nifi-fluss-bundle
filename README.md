@@ -1,0 +1,1 @@
+NiFi putFluss custom processor
